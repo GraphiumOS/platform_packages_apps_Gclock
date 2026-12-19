@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alarm_select_all">Select all</string>
+    <string name="alarm_group">Group</string>
+    <string name="alarm_pause">Pause</string>
+    <string name="alarm_delete">Delete</string>
+    <string name="alarm_turn_on">Turn on</string>
+    <string name="alarm_turn_off">Turn off</string>
+    <string name="alarm_clear_pause">Clear pause</string>
+    <string name="alarm_close_selection">Cancel selection</string>
+    <string name="alarm_selected_count">%1$d selected</string>
+    <string name="alarm_group_other">Other</string>
+    <plurals name="alarm_group_alarms">
+        <item quantity="one">%1$d alarm</item>
+        <item quantity="other">%1$d alarms</item>
+    </plurals>
+    <string name="alarm_group_alarms_on">%1$s · %2$d on</string>
+    <string name="alarm_group_fold">Show or hide the alarms of the group</string>
+    <string name="alarm_group_choose_title">Group</string>
+    <string name="alarm_group_new">New group…</string>
+    <string name="alarm_group_none">No group</string>
+    <string name="alarm_group_name_hint">Group name</string>
+    <string name="alarm_group_name_title">New group</string>
+    <string name="alarm_delete_selected_title">Delete alarms?</string>
+    <plurals name="alarm_delete_selected_message">
+        <item quantity="one">The selected alarm will be deleted.</item>
+        <item quantity="other">%1$d selected alarms will be deleted.</item>
+    </plurals>
+    <string name="alarm_pause_range_title">Pause range</string>
+    <plurals name="alarm_paused_toast">
+        <item quantity="one">Paused the selected alarm; a one-time alarm still rings</item>
+        <item quantity="other">Paused %1$d alarms; one-time alarms still ring</item>
+    </plurals>
+    <string name="alarm_group_toggle">Turn the group on or off</string>
+</resources>

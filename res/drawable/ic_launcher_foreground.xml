@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle elevation shadow -->
+    <path
+        android:fillColor="#1A1B3B8C"
+        android:pathData="M54,31A25,25 0,1 1,54 81A25,25 0,1 1,54 31z" />
+
+    <!-- Primary Indigo Outer Clock Ring -->
+    <path
+        android:fillColor="#FF2B5CE6"
+        android:pathData="M54,29A25,25 0,1 1,54 79A25,25 0,1 1,54 29z" />
+
+    <!-- Crisp White Clock Face -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,33A21,21 0,1 1,54 75A21,21 0,1 1,54 33z" />
+
+    <!-- Cardinal Hour Markers -->
+    <path
+        android:fillColor="#FFD4DEF7"
+        android:pathData="M52.5,36h3v4h-3z M52.5,68h3v4h-3z M36,52.5h4v3h-4z M68,52.5h4v3h-4z" />
+
+    <!-- Hour Hand (deep indigo) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54 L44,47"
+        android:strokeColor="#FF1B3FA8"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.2" />
+
+    <!-- Minute Hand (primary indigo) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54 L65,45"
+        android:strokeColor="#FF2B5CE6"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.6" />
+
+    <!-- Center Pivot Dot -->
+    <path
+        android:fillColor="#FF5B82F6"
+        android:pathData="M54,50.5A3.5,3.5 0,1 1,54 57.5A3.5,3.5 0,1 1,54 50.5z" />
+</vector>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="snooze_duration_entries">
+        <item>5 minutes</item>
+        <item>10 minutes</item>
+        <item>15 minutes</item>
+        <item>20 minutes</item>
+        <item>30 minutes</item>
+    </string-array>
+    <string-array name="snooze_duration_values">
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>30</item>
+    </string-array>
+
+    <string-array name="week_start_entries">
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Saturday</item>
+    </string-array>
+    <string-array name="week_start_values">
+        <item>1</item> <!-- Calendar.SUNDAY -->
+        <item>2</item> <!-- Calendar.MONDAY -->
+        <item>7</item> <!-- Calendar.SATURDAY -->
+    </string-array>
+    <string-array name="bedtime_hours_entries">
+        <item>6 hours before the alarm</item>
+        <item>7 hours before the alarm</item>
+        <item>8 hours before the alarm</item>
+        <item>9 hours before the alarm</item>
+    </string-array>
+    <string-array name="bedtime_hours_values">
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+    </string-array>
+</resources>

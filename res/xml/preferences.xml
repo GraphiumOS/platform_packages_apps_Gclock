@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="Alarm Settings">
+
+        <SeekBarPreference
+            android:defaultValue="7"
+            android:key="alarm_volume"
+            android:max="7"
+            android:title="Alarm Volume"
+            app:min="0"
+            app:showSeekBarValue="true" />
+
+        <Preference
+            android:key="alarm_sound"
+            android:summary="Default"
+            android:title="Alarm Sound" />
+
+        <ListPreference
+            android:defaultValue="10"
+            android:entries="@array/snooze_duration_entries"
+            android:entryValues="@array/snooze_duration_values"
+            android:key="snooze_duration"
+            android:title="Snooze Duration"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="General">
+
+        <ListPreference
+            android:defaultValue="2"
+            android:entries="@array/week_start_entries"
+            android:entryValues="@array/week_start_values"
+            android:key="week_start"
+            android:title="Start week on"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Bedtime">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="bedtime_enabled"
+            android:summary="A reminder to go to sleep before your next alarm"
+            android:title="Bedtime reminder" />
+
+        <ListPreference
+            android:defaultValue="8"
+            android:dependency="bedtime_enabled"
+            android:entries="@array/bedtime_hours_entries"
+            android:entryValues="@array/bedtime_hours_values"
+            android:key="bedtime_hours"
+            android:title="Remind me"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Timer">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="timer_sound"
+            android:summary="Play sound when timer ends"
+            android:title="Timer Sound" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="timer_vibration"
+            android:summary="Vibrate when timer ends"
+            android:title="Timer Vibration" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

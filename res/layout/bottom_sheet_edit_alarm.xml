@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet"
+    android:orientation="vertical"
+    android:paddingHorizontal="16dp"
+    android:paddingBottom="16dp"
+    android:paddingTop="8dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="4dp"
+        android:background="?attr/colorOutlineVariant" />
+
+    <TextView
+        android:id="@+id/text_display_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:gravity="center"
+        android:text="8:30 AM"
+        android:textStyle="bold"
+        android:layout_margin="10dp"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="32sp"
+        android:fontFamily="sans-serif-light" />
+
+    <LinearLayout
+        android:id="@+id/layout_days"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_sun"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_margin="1dp"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="S"
+            android:textSize="10sp"
+            app:cornerRadius="19dp"
+            android:checkable="true"
+            android:tag="1" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_mon"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_margin="1dp"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="M"
+            android:textSize="10sp"
+            app:cornerRadius="19dp"
+            android:checkable="true"
+            android:tag="2" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_tue"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_margin="1dp"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="T"
+            android:textSize="10sp"
+            app:cornerRadius="19dp"
+            android:checkable="true"
+            android:tag="3" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_wed"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_margin="1dp"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="W"
+            android:textSize="10sp"
+            app:cornerRadius="19dp"
+            android:checkable="true"
+            android:tag="4" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_thu"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_margin="1dp"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="T"
+            android:textSize="10sp"
+            app:cornerRadius="19dp"
+            android:checkable="true"
+            android:tag="5" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_fri"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_margin="1dp"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="F"
+            android:textSize="10sp"
+            app:cornerRadius="19dp"
+            android:checkable="true"
+            android:tag="6" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_sat"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_margin="1dp"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="S"
+            android:textSize="10sp"
+            app:cornerRadius="19dp"
+            android:checkable="true"
+            android:tag="7" />
+    </LinearLayout>
+
+    <!-- Label Item -->
+    <LinearLayout
+        android:id="@+id/item_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="1dp"
+        android:background="@drawable/bg_item_top"
+        android:gravity="center_vertical"
+        android:padding="10dp">
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_alarm"
+            app:tint="?attr/colorOnSurfaceVariant" />
+        <TextView
+            android:id="@+id/text_label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:text="Label"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Schedule and Pause Horizontal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_item_bottom"
+        android:layout_marginBottom="8dp"
+        android:padding="10dp">
+
+        <LinearLayout
+            android:id="@+id/btn_schedule_alarm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_vertical">
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:src="@drawable/outline_calendar"
+                app:tint="?attr/colorOnSurfaceVariant" />
+            <TextView
+                android:id="@+id/text_schedule"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="Schedule: for a date"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="14sp"
+                />
+        </LinearLayout>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="20dp"
+            android:background="?attr/colorOutlineVariant"
+            android:layout_marginHorizontal="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/item_pause"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_vertical">
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:src="@drawable/outline_calendar"
+                app:tint="?attr/colorOnSurfaceVariant" />
+            <TextView
+                android:id="@+id/text_pause_range"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Pause: date range"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Group: Sound, Vibrate, Flash -->
+    <LinearLayout
+        android:id="@+id/item_sound"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="1dp"
+        android:background="@drawable/bg_item_top"
+        android:gravity="center_vertical"
+        android:padding="10dp">
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/ic_lock_silent_mode_off"
+            app:tint="?attr/colorOnSurfaceVariant" />
+        <TextView
+            android:id="@+id/text_sound"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:text="Cuckoo"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="1dp"
+        android:background="@drawable/bg_item_middle"
+        android:gravity="center_vertical"
+        android:paddingVertical="4dp"
+        android:paddingHorizontal="10dp">
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/ic_lock_silent_mode"
+            app:tint="?attr/colorOnSurfaceVariant" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:text="Vibrate"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="14sp" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switch_vibrate"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:scaleX="0.75"
+            android:scaleY="0.75" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_item_bottom"
+        android:gravity="center_vertical"
+        android:paddingVertical="4dp"
+        android:paddingHorizontal="10dp">
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/ic_menu_camera"
+            app:tint="?attr/colorOnSurfaceVariant" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:text="Flash"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="14sp" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switch_flash"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:scaleX="0.75"
+            android:scaleY="0.75" />
+    </LinearLayout>
+
+    <!-- Group: Silence & Repeat -->
+    <LinearLayout
+        android:id="@+id/item_silence"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="1dp"
+        android:background="@drawable/bg_item_top"
+        android:gravity="center_vertical"
+        android:padding="10dp">
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/ic_lock_power_off"
+            app:tint="?attr/colorOnSurfaceVariant" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:text="Silence after"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="14sp" />
+        <TextView
+            android:id="@+id/text_silence"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10 min"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/item_repeat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_item_bottom"
+        android:gravity="center_vertical"
+        android:padding="10dp">
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/stat_notify_sync"
+            app:tint="?attr/colorOnSurfaceVariant" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:text="Repeat missed"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="14sp" />
+        <TextView
+            android:id="@+id/text_repeat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Indefinitely"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Buttons Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_delete_alarm"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:text="Delete"
+            android:textColor="?attr/colorError"
+            app:backgroundTint="?attr/colorErrorContainer"
+            app:cornerRadius="22dp"
+            app:iconSize="16dp"
+            app:iconTint="?attr/colorError" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_duplicate_alarm"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginHorizontal="4dp"
+            android:layout_weight="1"
+            android:text="Duplicate"
+            app:cornerRadius="22dp"
+            app:iconSize="16dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_save_alarm"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:text="Save"
+            app:cornerRadius="22dp" />
+    </LinearLayout>
+
+</LinearLayout>

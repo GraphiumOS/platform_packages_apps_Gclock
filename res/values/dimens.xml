@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The size of the keys of the timer keypad: smaller on short screens, so the time and the presets fit. -->
+    <dimen name="timer_key_size">66dp</dimen>
+</resources>

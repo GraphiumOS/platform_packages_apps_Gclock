@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="24dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="10dp">
+
+        <TextView
+            android:id="@+id/text_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Label"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="18sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btn_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Delete timer"
+            android:src="@drawable/outline_close"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="?attr/colorOnSurfaceVariant" />
+
+
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/progress_circular"
+            android:layout_width="230dp"
+            android:layout_height="180dp"
+            android:max="1000"
+            app:indicatorSize="175dp"
+            app:trackThickness="10dp"
+            app:trackCornerRadius="5dp"
+            app:trackColor="?attr/colorSurfaceVariant"
+            app:indicatorColor="?attr/colorPrimary"
+            app:layout_constraintEnd_toStartOf="@+id/controls_container"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/text_label" />
+
+        <TextView
+            android:id="@+id/text_remaining_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="900:00:00"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="30sp"
+            app:layout_constraintBottom_toBottomOf="@id/progress_circular"
+            app:layout_constraintEnd_toEndOf="@id/progress_circular"
+            app:layout_constraintStart_toStartOf="@id/progress_circular"
+            app:layout_constraintTop_toTopOf="@id/progress_circular" />
+
+
+        <LinearLayout
+            android:id="@+id/controls_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="10dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="4dp"
+            app:layout_constraintBottom_toBottomOf="@id/progress_circular"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/progress_circular"
+            app:layout_constraintTop_toTopOf="@id/progress_circular">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_reset"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="100dp"
+                android:layout_height="60dp"
+                app:icon="@android:drawable/ic_menu_revert"
+                app:iconGravity="textStart"
+                app:iconPadding="0dp"
+                app:iconSize="24dp"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.Clock.Medium" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_add_minute"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="100dp"
+                android:layout_height="60dp"
+                android:text="+1:00"
+                android:textSize="14sp"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.Clock.Medium" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_pause"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="100dp"
+                android:layout_height="60dp"
+                android:layout_marginBottom="4dp"
+                app:icon="@android:drawable/ic_media_pause"
+                app:iconGravity="textStart"
+                app:iconPadding="0dp"
+                app:iconSize="24dp"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.Clock.Medium" />
+
+        </LinearLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

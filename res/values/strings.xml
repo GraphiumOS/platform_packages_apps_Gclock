@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Clock</string>
+    <string name="title_alarm">Alarm</string>
+    <string name="title_clock">Clock</string>
+    <string name="title_timer">Timer</string>
+    <string name="title_stopwatch">Stopwatch</string>
+    <string name="action_settings">Settings</string>
+    <string name="snooze_duration_format">%1$d minutes</string>
+    <string name="default_label">Default</string>
+    <string name="unknown_sound">Unknown</string>
+    <string name="alarm_default_label">Alarm</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="alarm_slide_hint">Slide left to snooze, right to dismiss</string>
+    <string name="action_snooze_minutes">Snooze for %1$d min</string>
+    <string name="action_dismiss_alarm">Dismiss alarm</string>
+    <string name="action_skip_alarm">Skip this alarm</string>
+    <string name="alarm_skip_next">Skip next</string>
+    <string name="alarm_skip_to_day_hint">Hold to turn the alarm off until another day</string>
+    <string name="alarm_skip_to_day_title">Off through this day</string>
+    <string name="alarm_skipped_undo">Skipped \u00b7 Undo</string>
+    <string name="channel_alarm_status">Upcoming alarm</string>
+    <string name="channel_bedtime">Bedtime reminder</string>
+    <string name="bedtime_notification_title">Time to go to bed</string>
+    <string name="bedtime_notification_text">Your alarm rings at %1$s</string>
+    <string name="channel_alarm_ringing">Ringing alarm</string>
+    <string name="notification_upcoming_alarm">Upcoming alarm</string>
+    <string name="next_alarm">Next alarm: %1$s</string>
+    <string name="no_upcoming_alarms">No upcoming alarms</string>
+    <string name="toast_alarm_set">Alarm set for %1$s from now</string>
+    <string name="invalid_alarm_time">Invalid alarm time</string>
+    <string name="no_ringing_alarm">No alarm is ringing</string>
+    <string name="settings_title">Settings</string>
+    <plurals name="duration_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+</resources>
